@@ -1,6 +1,6 @@
 # Privacy policies
 
-This repository hosts the public privacy policy for **Catfancy**, an Android app by DENTERPRISES LLC. GitHub Pages serves it at:
+This repository hosts the public privacy policy for **MeowMeowBeans**, an Android app by DENTERPRISES LLC. GitHub Pages serves it at:
 
 **https://blakwerk.github.io/privacy/**
 
